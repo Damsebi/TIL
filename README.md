@@ -148,6 +148,13 @@
 - [Q·K·V로 이해하는 Self-Attention 계산과 Context Vector](DeepLearningAdvanced/3-1-3-3-self-attention-계산과-context-vector.md)
 - [Self-Attention 미니 구현과 Multi-Head Shape 디버깅](DeepLearningAdvanced/3-4-3-5-self-attention-구현과-multi-head-shape-디버깅.md)
 
+### Part 4. Transformer 구조와 Encoder·Decoder
+
+- [Transformer 전체 구조와 Encoder·Decoder의 역할](DeepLearningAdvanced/4-1-transformer-전체-구조와-encoder-decoder.md)
+- [위치 인코딩과 RoPE의 원리](DeepLearningAdvanced/4-2-positional-encoding과-rope.md)
+- [Encoder Block과 문장·토큰 분류](DeepLearningAdvanced/4-3-encoder-block과-문장-토큰-분류.md)
+- [Decoder-only의 다음 토큰 예측과 세 가지 Mask](DeepLearningAdvanced/4-4-decoder-only와-causal-loss-mask.md)
+
 ### Part 8. Prompting과 Fine-tuning
 
 - [Prompt-only Baseline 설계](DeepLearningAdvanced/8-2-prompt-only-baseline-설계.md)
